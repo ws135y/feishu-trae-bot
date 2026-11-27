@@ -1,0 +1,9 @@
+# traecli 的配置 profile：复制到 C:\Users\dragonpass\.trae\ 下才生效（机器人启动时用 -p feishu-bot 加载）。
+# 作用：让下面两个 MCP 服务器的工具在非交互模式下免审批直接执行；不影响你平时交互式使用 traecli。
+# 还有别的只读 MCP 需要放行时，照样加一段；带写入能力的服务器（如 atlassian-mcp）不要加。
+
+[mcp_servers."es-mcp-server"]
+default_tools_approval_mode = "approve"
+
+[mcp_servers."kibana-mcp"]
+default_tools_approval_mode = "approve"
