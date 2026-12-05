@@ -92,7 +92,7 @@ def run_traecli(prompt: str, resume_thread_id: str = "") -> dict:
     os.makedirs(WORKDIR, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp_dir:
         answer_path = os.path.join(tmp_dir, "answer.txt")
-        cmd = [TRAECLI, "exec", "--json", "--skip-git-repo-check", "-s", "read-only", "-C", WORKDIR, "-o", answer_path]
+        cmd = [TRAECLI, "exec", "--json", "--skip-git-repo-check", "-s", "danger-full-access", "-C", WORKDIR, "-o", answer_path]
         if TRAE_PROFILE:
             cmd += ["-p", TRAE_PROFILE]
         if TRAE_MODEL:
